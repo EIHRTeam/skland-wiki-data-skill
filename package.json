@@ -1,5 +1,5 @@
 {
   "dependencies": {
-    "@eihrteam/xml": "^0.3.3"
+    "@eihrteam/xml": "^1.0.0"
   }
 }
